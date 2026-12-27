@@ -1,0 +1,35 @@
+name: Ask to review the security
+description: For people who want to look at the code and try to break the app. This form is public.
+title: "Review request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for offering. **Everything you write here is public.** Don't put a flaw in this form. Use "Report a vulnerability" on the Security tab, which is private.
+        The app's owner reads each request and chooses who gets a copy of the code.
+  - type: input
+    id: name
+    attributes: { label: "Name or handle", description: "What we may call you. We ask again before showing it anywhere." }
+    validations: { required: true }
+  - type: textarea
+    id: background
+    attributes: { label: "Your background", description: "Security or Android work, with one or two public links if you have them. Students are welcome." }
+    validations: { required: true }
+  - type: dropdown
+    id: part
+    attributes:
+      label: What would you like to look at?
+      multiple: true
+      options: [Encryption and unlocking, Sharing between people, The Android app, Backup and recovery, The release process, Everything]
+    validations: { required: true }
+  - type: input
+    id: time
+    attributes: { label: "When could you finish?", placeholder: "For example, by the end of March" }
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Please confirm
+      options:
+        - { label: "I'll test only on my own devices with made-up passwords.", required: true }
+        - { label: "I'll report flaws privately and give time for a fix before talking about them.", required: true }
+        - { label: "I work for, or am paid by, a company with an interest in this app. (Tick if true. It doesn't rule you out.)" }

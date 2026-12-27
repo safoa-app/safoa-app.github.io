@@ -1,0 +1,19 @@
+@font-face { font-family: Hanken; src: url(assets/HankenGrotesk.ttf) format("truetype"); font-weight: 100 900; font-display: swap; }
+:root { --bg: #f5f7ff; --fg: #0b1533; --quiet: #3d4a6e; --panel: #e5eafa; --link: #075985; --button: #075985; --on: #fff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0b1533; --fg: #f1f5ff; --quiet: #c3cee8; --panel: #18254a; --link: #7dd3fc; --button: #7dd3fc; --on: #0b1533; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 18px/1.55 Hanken, system-ui, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+h1 { font-size: 3rem; margin: 0 0 .5rem; font-weight: 800; }
+h2 { margin: 2.5rem 0 .5rem; }
+a { color: var(--link); }
+.lead { font-size: 1.3rem; }
+.quiet { color: var(--quiet); font-size: .95rem; }
+#download { background: var(--panel); border-radius: 20px; padding: 1.5rem; margin: 1.5rem 0; }
+.button { display: block; text-align: center; padding: 1rem; border-radius: 999px; background: var(--button); color: var(--on); font-weight: 700; text-decoration: none; min-height: 48px; }
+.button.off { opacity: .55; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin: 1.5rem 0 0; }
+figure { margin: 0; }
+img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--panel); }
+figcaption { font-size: .9rem; color: var(--quiet); text-align: center; }
+footer { margin-top: 3rem; border-top: 1px solid var(--panel); font-size: .9rem; color: var(--quiet); }
