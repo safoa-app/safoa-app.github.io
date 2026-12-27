@@ -17,3 +17,4 @@ figure { margin: 0; }
 img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--panel); }
 figcaption { font-size: .9rem; color: var(--quiet); text-align: center; }
 footer { margin-top: 3rem; border-top: 1px solid var(--panel); font-size: .9rem; color: var(--quiet); }
+#fingerprint { overflow-wrap: anywhere; }

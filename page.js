@@ -14,6 +14,8 @@
     // release.sh writes the review line first in the notes.
     const line = String(release.body || "").split("\n")[0].trim();
     if (line.startsWith("AI-assisted security review:")) document.getElementById("review").textContent = line;
+    const print = String(release.body || "").match(/^Signing fingerprint \(SHA-256\): ([0-9a-f]{64})\s*$/m);
+    if (print) document.getElementById("fingerprint").textContent = print[1];
   } catch {
     // Offline or rate limited: keep what the page says.
   }
