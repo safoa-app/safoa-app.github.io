@@ -21,7 +21,6 @@
   <a id="button" class="button off" aria-disabled="true">Not released yet</a>
   <p id="version" class="quiet">No version has been published.</p>
   <p id="review">AI-assisted security review: not done yet for version 1.0.0. Human review: none yet. Reviewers are welcome.</p>
-  <p class="quiet">Until a human has reviewed it, we suggest not relying on it for bank passwords.</p>
 </section>
 
 <section class="shots">
@@ -30,8 +29,6 @@
   <figure><img src="assets/share.png" alt="The share screen, showing four words to read out" width="540" height="1200"><figcaption>Four words show whose key it is</figcaption></figure>
   <figure><img src="assets/unlock.png" alt="The unlock screen" width="540" height="1200"><figcaption>Password always, fingerprint on top</figcaption></figure>
 </section>
-<p class="quiet">Every account in these pictures is made up.</p>
-
 <section>
   <h2>How to install</h2>
   <ol>
@@ -39,7 +36,6 @@
     <li>Open the file. Android will ask you to allow installs from your browser. Allow it for this once, then turn it off again.</li>
     <li>Press Install.</li>
   </ol>
-  <p><strong>The first install is the weak point.</strong> This page can't prove a file is genuine: a hacked page could show false details beside a false file. If someone you know already has Safoa, ask them to send you the file. Their app has “Check a file”, which reads the real signature. After the first install, your phone refuses any update signed with a different key.</p>
   <h3>Signing fingerprint</h3>
   <p class="quiet" id="fingerprint">Published with the first release.</p>
 </section>
@@ -56,21 +52,18 @@
     <li>Your vault needs both your master password and a secret held by your phone's security chip.</li>
     <li>All encryption is done by libsodium.</li>
   </ul>
-  <h2>What it can't protect against</h2>
+  <h2>Sharing well</h2>
   <ul>
-    <li>Spyware on your phone, or a third-party keyboard, can read what you type and see.</li>
-    <li>Anyone you share with can read and keep what you sent. Removing them can't make them forget.</li>
-    <li>If someone takes over a contact's chat and you skip the four-word check, you may send passwords to a thief.</li>
-    <li>Many banks forbid giving your login to anyone. Sharing one can leave you with the loss.</li>
-    <li>The app can't check for updates. Come back here now and then.</li>
+    <li>Before you share with someone new, call them and compare the four words.</li>
+    <li>Share only with people you trust: they keep what you send them.</li>
+    <li>Safoa works offline, so come back here now and then for a new version.</li>
   </ul>
 </section>
 
 <section>
-  <h2>Security review</h2>
-  <p>This page says what has been checked, by whom and for which version. So far: an AI-assisted review of the design found 6 serious problems, which the design now deals with. No human has reviewed the app. The line under the download button says what has been checked for the latest version.</p>
+  <h2>Help check it</h2>
   <p><a href="https://github.com/safoa-app/safoa-app.github.io/issues/new?template=review-request.yml">Review this app</a>. The form is public and needs a free GitHub account.</p>
-  <p><a href="https://github.com/safoa-app/safoa-app.github.io/security/advisories/new">Report a security problem</a> privately. Please don't open a public issue for it.</p>
+  <p><a href="https://github.com/safoa-app/safoa-app.github.io/security/advisories/new">Report a security problem</a> privately.</p>
 </section>
 
 <footer>
